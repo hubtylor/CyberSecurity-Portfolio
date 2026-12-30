@@ -26,6 +26,20 @@ Projects will be organized according to the five CompTIA Security+ exam domains.
 
 5. Security Program Management and Oversight
 
+### Domain 2: Threats, Vulnerabilities, and Mitigations
+
+#### Lab 1: Web Application Vulnerability Assessment
+
+- **Status:** Completed (Introductory Assessment)
+- **Tools:** OWASP ZAP, OWASP Juice Shop, Docker Desktop
+- **Skills:** Vulnerability assessment, security alert analysis, HTTP response analysis, risk classification, and remediation recommendations.
+
+Conducted an introductory vulnerability assessment against an intentionally vulnerable web application in a controlled local environment. Analyzed security alerts, collected supporting evidence, and documented potential vulnerabilities and recommended remediation strategies.
+
+- [View Lab 1 Project](Domain-2-Threats-and-Vulnerabilities/Lab-1-Vulnerability-Assessment/)
+- [View Vulnerability Findings Report](Domain-2-Threats-and-Vulnerabilities/Lab-1-Vulnerability-Assessment/findings.md)
+- [View Supporting Evidence](Domain-2-Threats-and-Vulnerabilities/Lab-1-Vulnerability-Assessment/screenshots/)
+
 ## Goals
 
 - Earn the CompTIA Security+ certification.
